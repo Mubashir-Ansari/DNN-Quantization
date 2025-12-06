@@ -1,0 +1,25 @@
+# Datasets
+datasets/
+ALexNet/dataset/
+**/dataset/
+**/data/
+
+Inception/4-bit/models/state_dicts/
+Inception/5-bit/models/state_dicts/
+Inception/8-bit/models/state_dicts/
+
+ResNet-18/3-bit/models/state_dicts/
+ResNet-18/4-bit/models/state_dicts/
+ResNet-18/5-bit/models/state_dicts/
+ResNet-18/8-bit/models/state_dicts/
+
+VGG-11/3-bit/models/state_dicts/
+VGG-11/4-bit/models/state_dicts/
+VGG-11/5-bit/models/state_dicts/
+VGG-11/8-bit/models/state_dicts/
+
+# Model weights & checkpoints (keep them out of Git)
+*.pt
+*.pth
+*.ckpt
+*.bin
